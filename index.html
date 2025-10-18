@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Conversor ARS a USD</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <div class="contenedor">
+    <h2>Conversor ARS a USD</h2>
+
+    <label for="pesos">Ingrese Monto en ARS</label>
+    <input type="text" id="pesos" placeholder="1.000,00" />
+
+    <label for="cotizacion">Valor 1 USD en ARS</label>
+    <input type="text" id="cotizacion" placeholder="1000,00" />
+
+    <div class="actualizacion">
+      <label for="actualizacion">Actualizar Cotización</label>
+      <input type="checkbox" id="actualizacion" />
+      <span id="fechaHora"></span>
+    </div>
+
+    <div id="conversion"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
